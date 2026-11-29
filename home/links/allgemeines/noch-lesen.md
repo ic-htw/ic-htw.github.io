@@ -9,11 +9,14 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
-- Detecting the Unauthorized Devices Using the Linux Tools
-[(link)](https://meetcyber.net/detecting-the-unauthorized-devices-using-the-linux-tools-fa22073b87eb?sk=f312a356a32b15496f81880ccb2922ec)
+- Hugging Face Just Made a 27B Model 41% Smarter
+[(link)](https://www.towardsdeeplearning.com/hugging-face-just-made-a-27b-model-41-smarter-and-the-details-are-mind-blowing-b4622cbceede?sk=02c93a566b9f4f2a094ad43eba0f8280)
 
-- How to Secure Your Linux Server The Blue Team Way
-[(link)](https://medium.com/@cyber-ninjaaa/how-to-secure-your-linux-server-the-blue-team-way-03f89ec1fcb2)
+- Inkling 2 Mini vs Qwen 3.8 27B
+[(link)](https://medium.com/@anubhavgoyal101/213e0aae22c3?sk=58955779a2b1ce5b37853ca16669d898)
+
+- China just made vibe-coding free
+[(link)](https://medium.com/@yurinovicow/china-just-made-vibe-coding-free-22fbe26eada8?sk=1c2063b4710d56bbd1149aa3927259eb)
 
 - Qwen4-Max Has 2.4 Trillion Parameters and No Download. What Local Users Get Instead
 [(link)](https://medium.com/data-science-collective/qwen4-max-has-2-4-trillion-parameters-and-no-download-what-local-users-get-instead-29cfef54f021)

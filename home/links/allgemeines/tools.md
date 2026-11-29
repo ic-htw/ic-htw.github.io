@@ -28,6 +28,8 @@ is_slide: 0
 [(link)](https://github.com/matthuisman/gdrivedl)
 - gdrive download - wget
 [(link)](https://www.matthuisman.nz/2019/01/download-google-drive-files-wget-curl.html)
+- Inferno Ghostwriter
+[(link)](https://github.com/ThatShelbs/inferno-ghostwriter)
 - kiri Docker
 [(link)](https://runkiri.com/)
 - Obscura - headless browser engine - in Rust

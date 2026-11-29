@@ -21,6 +21,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- Before You Turn On Claude Code’s Code Mode, Read These 10 Things
+[(link)](https://levelup.gitconnected.com/before-you-turn-on-claude-codes-code-mode-read-these-10-things-411ab048f42f?sk=cda20ebf5e3c9a02e10a9f9cf1875759)
 - After waterfall, agile, and DevOps — Anthropic’s AI-Native SDLC playbook
 [(link)](https://vateo.medium.com/after-waterfall-agile-and-devops-anthropics-ai-native-sdlc-playbook-0131a3a9156e)
 - Anthropic’s Latest Study Reveals How the Top 1% Use AI

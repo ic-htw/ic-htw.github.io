@@ -79,5 +79,13 @@ is_slide: 0
 [(link)](https://meetcyber.net/5-tiny-linux-bash-scripts-that-tell-you-more-about-the-system-than-50-commands-3f63617960ba?sk=142d01372b9fb2b5659d10d82fa7d0a0)
 - 8 Bash Automation Scripts That You Need To Know Right Now
 [(link)](https://meetcyber.net/8-bash-automation-scripts-that-you-need-to-know-right-now-18b6714db082?sk=89e46ad1cf1c15c2449784412e37ee89)
+- 6 Ways to Investigate a Suspicious Process Running in the Linux
+[(link)](https://meetcyber.net/6-ways-to-investigate-a-suspicious-process-running-in-the-linux-411f8055f619?sk=8d99f731b2e2dc56bb94c7e8387cf984)
+- Detecting the Unauthorized Devices Using the Linux Tools
+[(link)](https://meetcyber.net/detecting-the-unauthorized-devices-using-the-linux-tools-fa22073b87eb?sk=f312a356a32b15496f81880ccb2922ec)
+- How to Secure Your Linux Server The Blue Team Way
+[(link)](https://medium.com/@cyber-ninjaaa/how-to-secure-your-linux-server-the-blue-team-way-03f89ec1fcb2)
+
+
 
 
