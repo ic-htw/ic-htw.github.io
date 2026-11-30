@@ -9,6 +9,15 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- One Command Gave My localhost Real HTTPS
+[(link)](https://medium.com/@TusharKanjariya/one-command-gave-my-localhost-real-https-afce83898f6c?sk=fa4877fc8817d7f0d8e20df54931c4af)
+
+- This New Python Feature Does Something f-Strings Can’t
+[(link)](https://dailypythonpro.medium.com/this-new-python-feature-does-something-f-strings-cant-54c5d394526e?sk=bf929602b608b04eeaefc1cf49458418)
+
+- Delta Lake or Apache Iceberg: the open format war is still a war
+[(link)](https://medium.com/ai-that-ships/delta-lake-or-apache-iceberg-the-open-format-war-is-still-a-war-e89e7749a2ce)
+
 - Hugging Face Just Made a 27B Model 41% Smarter
 [(link)](https://www.towardsdeeplearning.com/hugging-face-just-made-a-27b-model-41-smarter-and-the-details-are-mind-blowing-b4622cbceede?sk=02c93a566b9f4f2a094ad43eba0f8280)
 
