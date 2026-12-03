@@ -9,6 +9,18 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 1 
+[(link)](https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1/)
+
+- The hidden costs of CREATE TEMP TABLE: catalog bloat and LWLock:SInvalWrite
+[(link)](https://postgres.ai/blog/20261118-hidden-costs-of-create-temp-table)
+
+- Meta Just Beat a 70-Year-Old Machine Learning Algorithm (K-mean)
+[(link)](https://www.towardsdeeplearning.com/meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60b80e2cb8c4)
+
+- Python on the Backend is Dead
+[(link)](https://itnext.io/python-on-the-backend-is-dead-865da84db00d)
+
 - One Command Gave My localhost Real HTTPS
 [(link)](https://medium.com/@TusharKanjariya/one-command-gave-my-localhost-real-https-afce83898f6c?sk=fa4877fc8817d7f0d8e20df54931c4af)
 
