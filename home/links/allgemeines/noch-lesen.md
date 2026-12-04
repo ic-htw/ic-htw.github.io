@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Claude Wrote Anthropic’s New Rust API in a Week. Proving It Matched the Old One Took Months.
+[(link)](https://pub.towardsai.net/claude-wrote-anthropics-new-rust-api-in-a-week-proving-it-matched-the-old-one-took-months-0f8ab90fa774)
+
 - Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 1 
 [(link)](https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1/)
 
