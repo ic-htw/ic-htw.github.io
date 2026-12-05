@@ -9,6 +9,12 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Anthropic Says Stop Building AI Agents. Here’s What That Actually Means
+[(link)](https://medium.com/@UdaykiranEstari/anthropic-says-stop-building-ai-agents-heres-what-that-actually-means-54aa96e074e9?sk=f8e0fdf87f0fe1edde6b04130b395876)
+
+- You Only Need To Learn These 7 SQL Queries to Solve Any Problem
+[(link)](https://medium.com/@saquibdev/717909a3f9c2?sk=2233c30c76ca45f76dec27195dc85c4f)
+
 - Claude Wrote Anthropic’s New Rust API in a Week. Proving It Matched the Old One Took Months.
 [(link)](https://pub.towardsai.net/claude-wrote-anthropics-new-rust-api-in-a-week-proving-it-matched-the-old-one-took-months-0f8ab90fa774)
 
