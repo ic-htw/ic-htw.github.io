@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- curl for Hackers: A Practical Guide to HTTP, APIs & Web Testing
+[(link)](https://medium.com/@Cy5ec-rhythm/curl-for-hackers-a-practical-guide-to-http-apis-web-testing-89f3f2ccfc70)
+
 - Anthropic Says Stop Building AI Agents. Here’s What That Actually Means
 [(link)](https://medium.com/@UdaykiranEstari/anthropic-says-stop-building-ai-agents-heres-what-that-actually-means-54aa96e074e9?sk=f8e0fdf87f0fe1edde6b04130b395876)
 
