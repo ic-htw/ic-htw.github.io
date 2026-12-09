@@ -9,6 +9,12 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- 20 Things You Can Automate with Hermes Agent
+[(link)](https://medium.com/@techlatest.net/20-things-you-can-automate-with-hermes-agent-a-complete-guide-to-tools-integrations-and-e274ae52f3ec)
+
+- How I Made a Rust Server Hold 200,000 Users on 2 CPU Cores
+[(link)](https://medium.com/@sameernasirshaikh/how-i-made-a-rust-server-hold-200-000-users-on-2-cpu-cores-c3119c817c8b)
+
 - curl for Hackers: A Practical Guide to HTTP, APIs & Web Testing
 [(link)](https://medium.com/@Cy5ec-rhythm/curl-for-hackers-a-practical-guide-to-http-apis-web-testing-89f3f2ccfc70)
 
