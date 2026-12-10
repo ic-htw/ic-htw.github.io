@@ -19,6 +19,8 @@ is_slide: 0
 
 
 # Sonstiges
+- The Friend Suggestion That Explains Graphs Theory Better Than books
+[(link)](https://medium.com/data-science-collective/graphs-trees-dags-explained-with-your-phone-5f9c33887430?sk=c054fe31cdd915e8b7462dc3e8dfc643)
 - Wortwolken
 [(link)](https://www.wortwolken.com/)
 - Tanke Mecklenburgische

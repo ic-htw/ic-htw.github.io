@@ -5,6 +5,8 @@ title: AAA
 is_slide: 0
 ---
 # aaa
+- Meta Just Beat a 70-Year-Old Machine Learning Algorithm (K-mean)
+[(link)](https://www.towardsdeeplearning.com/meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60b80e2cb8c4)
 - 10 Regression Estimators That Don’t Collapse When Outliers Slip Into Production Data
 [(link)](https://medium.com/@Rohan_Dutt/10-regression-estimators-that-dont-collapse-when-outliers-slip-into-production-data-544120d3093a)
 - Understanding Gradient Descent

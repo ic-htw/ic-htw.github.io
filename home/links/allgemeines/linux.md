@@ -51,6 +51,9 @@ is_slide: 0
 # network
 - Networking for DevOps
 [(link)](https://medium.com/write-a-catalyst/networking-for-devops-the-complete-beginner-to-advanced-guide-for-modern-engineers-2cc5be694140)
+- One Command Gave My localhost Real HTTPS
+[(link)](https://medium.com/@TusharKanjariya/one-command-gave-my-localhost-real-https-afce83898f6c?sk=fa4877fc8817d7f0d8e20df54931c4af)
+
 
 
 

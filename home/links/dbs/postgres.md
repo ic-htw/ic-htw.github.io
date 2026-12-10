@@ -263,6 +263,8 @@ is_slide: 0
 
 
 # replication
+- Ten years of Postgres logical replication
+[(link)](https://tapoueh.org/blog/2026/09/ten-years-of-postgres-logical-replication/)
 - Postgres logical replication beyond one writer
 [(link)](https://tapoueh.org/blog/2026/11/postgres-logical-replication-beyond-one-writer/)
 - PostgreSQL Multi-Active Replication - Part 1: An Introduction

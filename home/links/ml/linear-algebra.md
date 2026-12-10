@@ -29,6 +29,8 @@ is_slide: 0
 
 
 # Eigenvector
+- Eigenvalues & Eigenvectors for People Who Hate Linear Algebra
+[(link)](https://pub.towardsai.net/eigenvalues-eigenvectors-for-people-who-hate-linear-algebra-11cf652fb12f)
 - Eigenvectors and Eigenfunctions in Differential Systems: An Exploratory Analysis
 [(link)](https://medium.com/@tomkob99_89317/eigenvectors-and-eigenfunctions-in-differential-systems-an-exploratory-analysis-e11b5d5bf251)
 - Eigenvectors Explained: The Magic Directions That Never Change

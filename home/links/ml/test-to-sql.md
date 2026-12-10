@@ -2,8 +2,12 @@
 
 
 # zzz
+- 10 Text-to-SQL Evaluation Techniques to Eradicate Hallucinations in Semantic Layers
+[(link)](https://medium.com/@Rohan_Dutt/10-text-to-sql-evaluation-techniques-to-eradicate-hallucinations-in-semantic-layers-8168982349e9)
+- 10 Text-to-SQL Self-Correction Loops to Automatically Repair Broken Queries on the Fly
+[(link)](https://medium.com/@Rohan_Dutt/10-text-to-sql-self-correction-loops-to-automatically-repair-broken-queries-on-the-fly-f2d8be4e1242?sk=dccbff581c1cf1191b6572aa3a0342bd)
 - 10 Text-to-SQL SELF CORRECTION Loops to Automatically Repair Broken Queries on the Fly
-[(link)](https://medium.com/@Rohan_Dutt/10-text-to-sql-self-correction-loops-to-automatically-repair-broken-queries-on-the-fly-4267c2f94dd9)
+[(link)](https://medium.com/@Rohan_Dutt/4267c2f94dd9?sk=86a588f9c34346a795361de28b1db1a1)
 - Google Finally Solved The Fragile Text-to-SQL Systems
 [(link)](https://medium.com/coding-nexus/google-finally-solved-the-fragile-text-to-sql-systems-63ce09c20670)
 - How I Built a Safe, Read-Only Natural Language SQL Agent That Even Managers Can Use

@@ -5,6 +5,12 @@ title: Abfragesprachen
 is_slide: 0
 ---
 # sql
+- Introducing YeSQL: Practical PostgreSQL, One Concept at a Time
+[(link)](bhttps://tapoueh.org/blog/2026/08/introducing-yesql-practical-postgresql-one-concept-at-a-time/bb)
+- Pattern #012: Funnel Analysis in SQL — How Many Users Actually Made It to the End?
+[(link)](https://blog.devgenius.io/pattern-012-funnel-analysis-in-sql-how-many-users-actually-made-it-to-the-end-b9b3d144f670)
+- You Only Need To Learn These 7 SQL Queries to Solve Any Problem
+[(link)](https://medium.com/@saquibdev/717909a3f9c2?sk=2233c30c76ca45f76dec27195dc85c4f)
 - SQL Cheat-Sheet for Data Science
 [(link)](https://medium.com/analytics-vidhya/sql-cheat-sheet-for-data-science-cf3005c0fb28)
 - Use The Index, Luke

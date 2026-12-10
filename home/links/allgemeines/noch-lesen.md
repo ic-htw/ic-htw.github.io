@@ -15,62 +15,11 @@ is_slide: 0
 - How I Made a Rust Server Hold 200,000 Users on 2 CPU Cores
 [(link)](https://medium.com/@sameernasirshaikh/how-i-made-a-rust-server-hold-200-000-users-on-2-cpu-cores-c3119c817c8b)
 
-- curl for Hackers: A Practical Guide to HTTP, APIs & Web Testing
-[(link)](https://medium.com/@Cy5ec-rhythm/curl-for-hackers-a-practical-guide-to-http-apis-web-testing-89f3f2ccfc70)
-
 - Anthropic Says Stop Building AI Agents. Here’s What That Actually Means
 [(link)](https://medium.com/@UdaykiranEstari/anthropic-says-stop-building-ai-agents-heres-what-that-actually-means-54aa96e074e9?sk=f8e0fdf87f0fe1edde6b04130b395876)
 
-- You Only Need To Learn These 7 SQL Queries to Solve Any Problem
-[(link)](https://medium.com/@saquibdev/717909a3f9c2?sk=2233c30c76ca45f76dec27195dc85c4f)
-
-- Claude Wrote Anthropic’s New Rust API in a Week. Proving It Matched the Old One Took Months.
-[(link)](https://pub.towardsai.net/claude-wrote-anthropics-new-rust-api-in-a-week-proving-it-matched-the-old-one-took-months-0f8ab90fa774)
-
 - Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 1 
 [(link)](https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1/)
-
-- The hidden costs of CREATE TEMP TABLE: catalog bloat and LWLock:SInvalWrite
-[(link)](https://postgres.ai/blog/20261118-hidden-costs-of-create-temp-table)
-
-- Meta Just Beat a 70-Year-Old Machine Learning Algorithm (K-mean)
-[(link)](https://www.towardsdeeplearning.com/meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60b80e2cb8c4)
-
-- Python on the Backend is Dead
-[(link)](https://itnext.io/python-on-the-backend-is-dead-865da84db00d)
-
-- One Command Gave My localhost Real HTTPS
-[(link)](https://medium.com/@TusharKanjariya/one-command-gave-my-localhost-real-https-afce83898f6c?sk=fa4877fc8817d7f0d8e20df54931c4af)
-
-- This New Python Feature Does Something f-Strings Can’t
-[(link)](https://dailypythonpro.medium.com/this-new-python-feature-does-something-f-strings-cant-54c5d394526e?sk=bf929602b608b04eeaefc1cf49458418)
-
-- Delta Lake or Apache Iceberg: the open format war is still a war
-[(link)](https://medium.com/ai-that-ships/delta-lake-or-apache-iceberg-the-open-format-war-is-still-a-war-e89e7749a2ce)
-
-- Hugging Face Just Made a 27B Model 41% Smarter
-[(link)](https://www.towardsdeeplearning.com/hugging-face-just-made-a-27b-model-41-smarter-and-the-details-are-mind-blowing-b4622cbceede?sk=02c93a566b9f4f2a094ad43eba0f8280)
-
-- Inkling 2 Mini vs Qwen 3.8 27B
-[(link)](https://medium.com/@anubhavgoyal101/213e0aae22c3?sk=58955779a2b1ce5b37853ca16669d898)
-
-- China just made vibe-coding free
-[(link)](https://medium.com/@yurinovicow/china-just-made-vibe-coding-free-22fbe26eada8?sk=1c2063b4710d56bbd1149aa3927259eb)
-
-- Qwen4-Max Has 2.4 Trillion Parameters and No Download. What Local Users Get Instead
-[(link)](https://medium.com/data-science-collective/qwen4-max-has-2-4-trillion-parameters-and-no-download-what-local-users-get-instead-29cfef54f021)
-
-- CVE-2026–6460 (CVSS 8.8): The PostgreSQL RCE Flaw That Hid for 22 Years and How to Patch It
-[(link)](https://medium.com/codex/cve-2026-6460-cvss-8-8-the-postgresql-rce-flaw-that-hid-for-22-years-and-how-to-patch-it-63d7b419a22c)
-
-- Forget OpenCode. PI Agent Harness 10x Better
-[(link)](https://medium.com/data-science-collective/forget-opencode-pi-agent-harness-10x-better-9f6aa1439d2a?sk=a5d1c7a7336f914ee9ef897db80e8960)
-
-- Minimalist Dev Setup 2026: Terminal, CLI Agent, and Git Hooks on Windows and Linux
-[(link)](https://towardsdev.com/minimalist-dev-setup-2026-terminal-cli-agent-and-git-hooks-on-windows-and-linux-c541bd6761ba?sk=3fb03118eb2ca72d49fb48d839eb23e5)
-
-- The Friend Suggestion That Explains Graphs Theory Better Than books
-[(link)](https://medium.com/data-science-collective/graphs-trees-dags-explained-with-your-phone-5f9c33887430?sk=c054fe31cdd915e8b7462dc3e8dfc643)
 
 - Benchmarking Vector search in six database engines
 [(link)](https://www.percona.com/blog/benchmarking-vector-search-in-six-database-engines/)
@@ -111,14 +60,8 @@ is_slide: 0
 - The Death of Dashboards
 [(link)](https://medium.com/data-science-collective/the-death-of-dashboards-558ba0893926)
 
-- How 7 Simple Logging Principles Made Me a Better Senior Developer
-[(link)](https://medium.com/@vndpal/how-7-simple-logging-principles-made-me-a-better-senior-developer-246a627e2546?sk=03f8def5609531306b03186b5df6efb7)
-
 - Interview Question: How to Quickly Delete Millions of Records from a Table?
 [(link)](https://medium.com/@umeshcapg/interview-question-how-to-quickly-delete-millions-of-records-from-a-table-965a0c735752)
-
-- Obsidian Rebuilt Mermaid From Scratch. Pele Renders Diagrams 500x Faster.
-[(link)](https://medium.com/@vinayanand2/obsidian-rebuilt-mermaid-from-scratch-pele-renders-diagrams-500x-faster-e20c2280f555)
 
 - Why is PostgreSQL's Numeric Type so Slow?
 [(link)](https://www.pgedge.com/blog/why-is-postgresql-s-numeric-type-so-slow)
@@ -126,50 +69,20 @@ is_slide: 0
 - DocumentDB 1.0 is here
 [(link)](https://documentdb.io/blogs/posts/documentdb-1-0/)
 
-- Why Geohash Joins in SQL Are More Powerful Than You Think
-[(link)](https://medium.com/@Rohan_Dutt/why-geohash-joins-in-sql-are-more-powerful-than-you-think-and-how-to-master-it-568bc2e49c93)
-
-- 10 Text-to-SQL Self-Correction Loops to Automatically Repair Broken Queries on the Fly
-[(link)](https://medium.com/@Rohan_Dutt/10-text-to-sql-self-correction-loops-to-automatically-repair-broken-queries-on-the-fly-f2d8be4e1242)
-
-- LangChain and LangGraph are DEAD? So what to USE!!
-[(link)](https://medium.com/@writertripathi/langchain-and-langgraph-are-dead-so-what-to-use-4a6033621fce)
-
-- 10 Text-to-SQL Evaluation Techniques to Eradicate Hallucinations in Semantic Layers
-[(link)](https://medium.com/@Rohan_Dutt/10-text-to-sql-evaluation-techniques-to-eradicate-hallucinations-in-semantic-layers-8168982349e9)
-
-- 10 SQL Patterns Every Data Engineer Should Know By Heart
-[(link)](https://medium.com/@diogofcul/10-sql-patterns-every-data-engineer-should-know-by-heart-76b7253e0b19)
-
 - What’s new in dbt v2 / dbt Fusion vs. dbt core? Everything explained
 [(link)](https://medium.com/@hugolu87/whats-new-in-dbt-v2-dbt-fusion-vs-dbt-core-everything-explained-7c41d9f6984d)
 
 - Why ASOF JOIN in SQL Is More Powerful Than You Think
 [(link)](https://medium.com/@Rohan_Dutt/why-asof-join-in-sql-is-more-powerful-than-you-think-and-how-to-master-it-602fc028af00)
 
-- The American DeepSeek Is Here, and It Just Beat Opus 5 on a Viral Test
-[(link)](https://medium.com/the-ai-studio/the-american-deepseek-is-here-and-it-just-beat-opus-5-on-a-viral-test-3588a89eb350)
-
 - Why Traditional ETL is Dead: The Rise of Agentic Data Engineering
 [(link)](https://medium.com/@seaflux/why-traditional-etl-is-dead-the-rise-of-agentic-data-engineering-34c4311f1d6c)
-
-- ponytail git
-[(link)](bbhttps://github.com/dietrichgebert/ponytailb)
-
-- Evaluating Jev vs OpenAI Decisions vs Scaledown on a Real Sports Problem
-[(link)](https://medium.com/realworld-ai-use-cases/evaluating-jev-vs-openai-decisions-vs-scaledown-on-a-real-sports-problem-c4778b65c22abbb)
 
 - Java Already Had HashMap… So Why Did They Create ConcurrentHashMap?
 [(link)](https://hiteshdhamshaniya-wvmagic.medium.com/java-already-had-hashmap-so-why-did-they-create-concurrenthashmap-82de75a4e2ca)
 
-- Anthropic Just Revealed 12 New Rules for Prompting Claude Opus 5.5
-[(link)](https://blog.vijayasekhardeepak.com/anthropic-just-revealed-12-new-rules-for-prompting-claude-opus-5-5-e57c6275efe0)
-
 - Why Instagram Avoids JOINs at Scale
 [(link)](https://towardsdev.com/why-instagram-avoids-joins-at-scale-system-design-deep-dive-on-denormalization-and-read-b66f4a9f2c91?sk=9a712642f60bfba3b3bff14490f7804e)
-
-- 10 Popular Architecture Practices That Do More Harm Than Good
-[(link)](https://medium.com/@vndpal/10-popular-architecture-practices-that-do-more-harm-than-good-8c1a278330e5?sk=06cfe76b874a5dc295068ac9343fbacc)
 
 - Client sends a deeply nested JSON with 10,000+ objects. Deserialization takes 800ms. What can you optimize ?
 [(link)](https://medium.com/@umeshcapg/client-sends-a-deeply-nested-json-with-10-000-objects-d4dca3efbcaf?sk=f6a93ef8867c4d701a4b8d4b56b59309)
@@ -192,47 +105,11 @@ is_slide: 0
 - RAG vs OKF: Stop Choosing One. Why AI Agents Need Both
 [(link)](https://pub.towardsai.net/rag-vs-okf-stop-choosing-one-why-ai-agents-need-both-72caf114acef)
 
-- I Used CompletableFuture to Optimize My Code
-[(link)](https://towardsdev.com/i-used-completablefuture-to-optimize-my-code-and-the-interviewer-said-youre-planting-a-time-3a375fe83451?sk=19ab5aaf8e7caff5a0c42b17eac512cd)
-
-- Google Just Made the Biggest Comeback of the Year: Argon Takes #1
-[(link)](https://medium.com/the-ai-studio/google-just-made-a-huge-comeback-with-its-new-model-argon-189df97f2aff)
-
-- Google Senior Manager Reveals the Brutal Reality of AI and Layoffs Tech Jobs
-[(link)](https://medium.com/@gaddamnaveen192/google-senior-manager-reveals-the-brutal-reality-of-ai-and-layoffs-tech-jobs-aa8597f17808)
-
-- Beyond CLAUDE.md: The 4 Files Anthropic Uses to Build an AI-Native SDLC
-[(link)](https://medium.com/ai-all-in/beyond-claude-md-the-4-files-anthropic-uses-to-build-an-ai-native-sdlc-ef4227caec7c)
-
-- Pattern #012: Funnel Analysis in SQL — How Many Users Actually Made It to the End?
-[(link)](https://blog.devgenius.io/pattern-012-funnel-analysis-in-sql-how-many-users-actually-made-it-to-the-end-b9b3d144f670)
-
-- What Google’s New SDLC Paper Got Right About AI-Assisted Software Development
-[(link)](https://levelup.gitconnected.com/what-googles-new-sdlc-paper-got-right-about-ai-assisted-software-development-9bcc97879498)
-
-- Query plan rewriting in PostgreSQL
-[(link)](https://theconsensus.dev/p/2026/09/13/query-plan-rewriting-in-postgresql.html)
-
-- Embabel Agent Framework - git
-[(link)](https://github.com/embabel/embabel-agent)
-
-- Eigenvalues & Eigenvectors for People Who Hate Linear Algebra
-[(link)](https://pub.towardsai.net/eigenvalues-eigenvectors-for-people-who-hate-linear-algebra-11cf652fb12f)
-
 - Why Spatial Data Indexing (R-Trees) More Powerful Than You Think
 [(link)](https://medium.com/@Rohan_Dutt/why-spatial-data-indexing-r-trees-more-powerful-than-you-think-and-how-to-master-them-ffdc5845bcc2)
 
-- Duckle 
-[(link)](https://duckle.org/)
-
-- Ten years of Postgres logical replication
-[(link)](https://tapoueh.org/blog/2026/09/ten-years-of-postgres-logical-replication/)
-
 - How to set-up Real-Time Anomaly Detection for dbt models
 [(link)](bhttps://medium.com/@hugolu87/how-to-set-up-real-time-anomaly-detection-for-dbt-models-c41e0e74aeedbb)
-
-- 11 Claude Code Techniques That Will Completely Change How You Build With AI
-[(link)](https://medium.com/@theexplainer/11-claude-code-techniques-that-will-completely-change-how-you-build-with-ai-f4ba70ba5e87)
 
 - System Design Interview: How Would You Avoid Overselling Inventory During a Flash Sale?
 [(link)](https://codefarm0.medium.com/system-design-interview-how-would-you-avoid-overselling-inventory-during-a-flash-sale-1cf844eca0b9)
@@ -242,18 +119,6 @@ is_slide: 0
 
 - Stop Using UUID Everywhere: The Primary Key Decision That Actually Matters
 [(link)](https://medium.com/javarevisited/stop-using-uuid-everywhere-the-primary-key-decision-that-actually-matters-0d8fa78cf280)
-
-- Tom Lane on the Architectural Decisions That Shaped 30 Years of Postgres
-[(link)](https://www.snowflake.com/en/blog/engineering/30-years-of-postgres-architecture-tom-lane/)
-
-- GPT-6 Astra vs Claude and the Open Models: What the Benchmarks Don’t Tell You
-[(link)](https://medium.com/@han.heloir/gpt-6-astra-vs-claude-and-the-open-models-what-the-benchmarks-dont-tell-you-7f5ed78c8885)
-
-- One Command Tells You What Local LLM Your Computer Can Run in 2026
-[(link)](https://medium.com/@anubhavgoyal101/one-command-tells-you-what-local-llm-your-computer-can-run-in-2026-2932a0611412)
-
-- I’m a Java Developer. Everyone Said I’d Be Replaced by AI. Here’s What Actually Happened.
-[(link)](https://medium.com/@sumanthpoola/im-a-java-developer-everyone-said-i-d-be-replaced-by-ai-here-s-what-actually-happened-276d214a7a1a)
 
 - OpenClaw 2.0 Just Dropped and It Is a Massive Upgrade
 [(link)](https://medium.com/@pranithnaikpranit/2333df6bd397?sk=056a8014568236153b64aa16ead08040)
@@ -265,7 +130,7 @@ is_slide: 0
 [(link)](https://medium.com/@vutrinh274/databricks-introduced-a-new-database-that-could-change-everything-99e24709846f)
 
 - I Explained Partial Derivatives to a Friend at Dinner. She Made Me Write It Down
-[(link)](bbhttps://medium.com/data-science-collective/partial-derivatives-explained-simply-26349407e685b)
+[(link)](https://medium.com/data-science-collective/partial-derivatives-explained-simply-26349407e685)
 
 - 10 SQL Techniques for Designing Reliable Distributed Transactions Across Multiple Databases
 [(link)](https://medium.com/@Rohan_Dutt/10-sql-techniques-for-designing-reliable-distributed-transactions-across-multiple-databases-e6262e839226)
@@ -276,41 +141,18 @@ is_slide: 0
 - Read your own writes, off the primary
 [(link)](https://boringsql.com/posts/read-your-own-writes/)
 
-- Introducing YeSQL: Practical PostgreSQL, One Concept at a Time
-[(link)](bhttps://tapoueh.org/blog/2026/08/introducing-yesql-practical-postgresql-one-concept-at-a-time/bb)
-
 - pg-catalog-almanac
 [(link)](https://richyen.com/postgres/2026/08/31/pg_catalog_almanac.html)
 
 - pgterm
 [(link)](https://pgterm.dev/)
 
-- sabiql - DB TUI 
-[(link)](bbb)
-
-- AWS Glue 6.0: The 30% Price Cut Isn’t the Whole Story
-[(link)](https://cloudwithazeem.medium.com/aws-glue-6-0-the-30-price-cut-isnt-the-whole-story-6ef3aa57fd9d)
-
-- Don’t Become a “Data Engineer” in 2026 — At Least Not the Way, We Defined It Before
-[(link)](https://medium.com/towards-data-engineering/dont-become-a-data-engineer-in-2026-at-least-not-the-way-we-defined-it-before-e0a02f7c88df)
-
-- How AI Is Reshaping Data Engineering: A Practical Guide With Examples
-[(link)](https://medium.com/area-21/how-ai-is-reshaping-data-engineering-a-practical-guide-with-examples-5b120dc0c2b4)
 
 - dbt Turned Data Engineers Into Analysts. That Trade Deserves More Scrutiny Than It Gets
 [(link)](https://medium.com/codetodeploy/dbt-turned-data-engineers-into-analysts-that-trade-deserves-more-scrutiny-than-it-gets-54ec3064388c)
 
-- AWS Acquires DuckLabs: A new future for DuckDB
-[(link)](https://medium.com/@hugolu87/aws-acquires-ducklabs-a-new-future-for-duckdb-fc0ad3a156aa)
-
-- 7 Best AI Coding Agents Every Developer Should Know in 2026
-[(link)](https://towardsdev.com/7-best-ai-coding-agents-every-developer-should-know-in-2026-b0d34257b728?sk=ea913fa19580dbae1b2ea08d63739370)
-
 - Why Serverless SQL Compute Models More Powerful Than You Think 
 [(link)](https://medium.com/@Rohan_Dutt/why-serverless-sql-compute-models-more-powerful-than-you-think-and-how-to-master-them-cf6deb29514b)
-
-- The New SDLC With Vibe Coding
-[(link)](https://www.kaggle.com/whitepaper-the-new-SDLC-with-vibe-coding)
 
 - The Modern Python Project Layout That Saved My Production Code
 [(link)](https://dailypythonpro.medium.com/the-modern-python-project-layout-that-saved-my-production-code-1966ec0237f9)

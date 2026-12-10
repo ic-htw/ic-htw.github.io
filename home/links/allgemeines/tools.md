@@ -18,8 +18,12 @@ is_slide: 0
 [(link)](https://csvbase.com/)
 - Cube agentic analytics platform
 [(link)](https://docs.cube.dev/docs/introduction)
+- curl for Hackers: A Practical Guide to HTTP, APIs & Web Testing
+[(link)](https://medium.com/@Cy5ec-rhythm/curl-for-hackers-a-practical-guide-to-http-apis-web-testing-89f3f2ccfc70)
 - Firefox Local Mode: Goodbye, localhost?
 [(link)](https://medium.com/@TusharKanjariya/firefox-local-mode-goodbye-localhost-fbde4762cc44?sk=c4eed3012395f5690286ea5eb5e4956c)
+- Duckle - ETL
+[(link)](https://duckle.org/)
 - fsspec 
 [(link)](https://pypi.org/project/fsspec/)
 - Google Dataset Search

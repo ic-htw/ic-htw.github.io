@@ -18,9 +18,17 @@ is_slide: 0
 [(link)](https://ai.gopubby.com/beyond-the-prompt-why-context-engineering-is-the-future-of-production-ai-1625c94194e4)
 - Build your own Large Language Model (LLM) From Scratch Using PyTorch
 [(link)](https://pub.towardsai.net/build-your-own-large-language-model-llm-from-scratch-using-pytorch-9e9945c24858)
+- ponytail - prompt/skill package that pushes AI coding agents to write less code
+[(link)](https://github.com/dietrichgebert/ponytail)
 
 # ai provider
 ## anthropic
+- 11 Claude Code Techniques That Will Completely Change How You Build With AI
+[(link)](https://medium.com/@theexplainer/11-claude-code-techniques-that-will-completely-change-how-you-build-with-ai-f4ba70ba5e87)
+- Beyond CLAUDE.md: The 4 Files Anthropic Uses to Build an AI-Native SDLC
+[(link)](https://medium.com/ai-all-in/beyond-claude-md-the-4-files-anthropic-uses-to-build-an-ai-native-sdlc-ef4227caec7c)
+- Anthropic Just Revealed 12 New Rules for Prompting Claude Opus 5.5
+[(link)](https://blog.vijayasekhardeepak.com/anthropic-just-revealed-12-new-rules-for-prompting-claude-opus-5-5-e57c6275efe0)
 - Before You Turn On Claude Code’s Code Mode, Read These 10 Things
 [(link)](https://levelup.gitconnected.com/before-you-turn-on-claude-codes-code-mode-read-these-10-things-411ab048f42f?sk=cda20ebf5e3c9a02e10a9f9cf1875759)
 - After waterfall, agile, and DevOps — Anthropic’s AI-Native SDLC playbook

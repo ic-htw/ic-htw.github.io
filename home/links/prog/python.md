@@ -20,6 +20,8 @@ is_slide: 0
 
 
 # Allgemein
+- This New Python Feature Does Something f-Strings Can’t
+[(link)](https://dailypythonpro.medium.com/this-new-python-feature-does-something-f-strings-cant-54c5d394526e?sk=bf929602b608b04eeaefc1cf49458418)
 - Python. Then These 7 Features
 [(link)](https://python.plainenglish.io/i-thought-i-knew-python-then-these-7-features-humbled-me-completely-8a2c6b5862ce)
 - These Python One-Liners Replaced 40 Lines of My Code
