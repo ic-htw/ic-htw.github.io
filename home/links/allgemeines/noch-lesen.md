@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Your $20 Google Subscription Has a $11,000 GPU Hiding Inside It
+[(link)](https://levelup.gitconnected.com/how-to-get-free-96gb-nvidia-gpu-google-colab-e755c8db1cfa?sk=c65a50dac9d1bcaed53a415076f0ff61)
+
 - 20 Things You Can Automate with Hermes Agent
 [(link)](https://medium.com/@techlatest.net/20-things-you-can-automate-with-hermes-agent-a-complete-guide-to-tools-integrations-and-e274ae52f3ec)
 
