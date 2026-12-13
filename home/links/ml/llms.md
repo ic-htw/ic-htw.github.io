@@ -23,6 +23,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- 4 Lines Every CLAUDE.md File Needs 
+[(link)](https://pub.towardsai.net/4-lines-every-claude-md-file-needs-most-dont-have-them-8abfcef126a9?sk=dee304bd539cc9b7c630fdf5c1a82e77)
 - 11 Claude Code Techniques That Will Completely Change How You Build With AI
 [(link)](https://medium.com/@theexplainer/11-claude-code-techniques-that-will-completely-change-how-you-build-with-ai-f4ba70ba5e87)
 - Beyond CLAUDE.md: The 4 Files Anthropic Uses to Build an AI-Native SDLC
