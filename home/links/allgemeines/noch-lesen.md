@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- The NotebookLM-Claude Combo Is Doing the Work of a Whole Research Team
+[(link)](https://medium.com/@mubashirburfat4/the-notebooklm-claude-combo-is-doing-the-work-of-a-whole-research-team-9dc2bf374bb5)
+
 - Your $20 Google Subscription Has a $11,000 GPU Hiding Inside It
 [(link)](https://levelup.gitconnected.com/how-to-get-free-96gb-nvidia-gpu-google-colab-e755c8db1cfa?sk=c65a50dac9d1bcaed53a415076f0ff61)
 

@@ -8,6 +8,8 @@ is_slide: 0
 # aaa
 - anydoc - git
 [(link)](https://github.com/firecrawl/anydoc)
+- Baidu’s Unlimited-OCR: The 3B Model That Reads 40 Pages in a Single Pass
+[(link)](https://medium.com/@pankaj_pandey/baidus-unlimited-ocr-the-3b-model-that-reads-40-pages-in-a-single-pass-6e23baeba7a8)
 - bitlocker
 [(link)](https://it-learner.de/auch-unter-linux-laesst-sich-auf-einen-mit-bitlocker-verschluesselten-datentraeger-zugreifen/)
 - CatBoost
@@ -40,6 +42,8 @@ is_slide: 0
 [(link)](https://github.com/h4ckf0r0day/obscura)
 - Powershell
 [(link)](https://docs.microsoft.com/de-de/powershell/scripting/overview?view=powershell-7.2)
+- Qwen Image Edit
+[(link)](https://qwen-image.org/qwen-image-edit)
 - Scrapling -  Python Web Scraping framework
 [(link)](https://scrapling.readthedocs.io/en/latest/)
 - Testcontainers 
