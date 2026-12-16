@@ -23,6 +23,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- CLAUDE.md vs SKILL.md vs MCP: The Modern Agent Stack Explained
+[(link)](https://pub.towardsai.net/claude-md-vs-skill-md-vs-mcp-modern-agent-stack-2026-explained-9be9c08974de?sk=c4c36f20858bfdd0267a9e6e0b03e592)
 - 4 Lines Every CLAUDE.md File Needs 
 [(link)](https://pub.towardsai.net/4-lines-every-claude-md-file-needs-most-dont-have-them-8abfcef126a9?sk=dee304bd539cc9b7c630fdf5c1a82e77)
 - 11 Claude Code Techniques That Will Completely Change How You Build With AI

@@ -9,6 +9,24 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- What Does It Actually Cost to Run Kimi K3 Yourself?
+[(link)](https://medium.com/@anubhavgoyal101/c1e09b647c92?sk=40c778c6fd6c33f8dc8d8519c7a26840)
+
+- FreeLLMAPI
+[(link)](https://github.com/tashfeenahmed/freellmapi)
+
+- The App Store is dead? The Play Store is dead? Claude Launched Explore !!
+[(link)](https://medium.com/@imharshverma/the-app-store-is-dead-the-play-store-is-dead-claude-launched-explore-b020b26ac213?sk=e5990d772285b22f784b313ec9e5fbb0)
+
+- How to Let Your Coding Agent Prove Its Code
+[(link)](https://medium.com/ai-all-in/let-your-coding-agent-prove-its-code-d34fc369156f?sk=6eb1b734dfc3cbfdb33dfc16f8928c2c)
+
+- Jev Is 100× Cheaper Than Claude — But Its Real Advantage Isn’t Price
+[(link)](https://medium.com/data-science-collective/jev-is-100-cheaper-than-claude-but-its-real-advantage-isnt-price-371c1f840c6a)
+
+- Why Is China Giving Away Its Best AI Models to the World for Free?
+[(link)](https://medium.com/predict/why-is-china-giving-away-ai-models-for-free-0fb9f3e92e41)
+
 - The NotebookLM-Claude Combo Is Doing the Work of a Whole Research Team
 [(link)](https://medium.com/@mubashirburfat4/the-notebooklm-claude-combo-is-doing-the-work-of-a-whole-research-team-9dc2bf374bb5)
 
