@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Tom Lane on the Architectural Decisions That Shaped 30 Years of Postgres
+[(link)](https://www.snowflake.com/en/blog/engineering/30-years-of-postgres-architecture-tom-lane/)
+
 - What Does It Actually Cost to Run Kimi K3 Yourself?
 [(link)](https://medium.com/@anubhavgoyal101/c1e09b647c92?sk=40c778c6fd6c33f8dc8d8519c7a26840)
 
