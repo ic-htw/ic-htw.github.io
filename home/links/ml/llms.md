@@ -23,6 +23,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- Build a Project Knowledge Base for Claude Code
+[(link)](https://medium.com/@pankaj_pandey/build-a-project-knowledge-base-for-claude-code-8cf48f350bdc)
 - CLAUDE.md vs SKILL.md vs MCP: The Modern Agent Stack Explained
 [(link)](https://pub.towardsai.net/claude-md-vs-skill-md-vs-mcp-modern-agent-stack-2026-explained-9be9c08974de?sk=c4c36f20858bfdd0267a9e6e0b03e592)
 - 4 Lines Every CLAUDE.md File Needs 

@@ -9,6 +9,21 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Building Quixote: A C++20 Arrow Query Engine Written with Coding Agents
+[(link)](https://kenn.io/blog/building-quixote/)
+
+- What I said to the agents that built Quixote
+[(link)](https://kenn.io/blog/prompting-quixote/)
+
+- 9 Built-In Python Modules That Replace PyPI Dependencies
+[(link)](https://dailypythonpro.medium.com/9-built-in-python-modules-that-replace-pypi-dependencies-1fb50ca9718b?sk=7e832a1a276e3a4221da63c9ea1d06b9)
+
+- Laya: a free, local alternative to Jev — and it can even play Doom(ish)
+[(link)](https://medium.com/@christian.graham_49279/laya-a-free-local-alternative-to-jev-and-it-can-even-play-doom-ish-42e2292e541e)
+
+- Qwen 3.8-27B Comes in 24 Files on Hugging Face. Which One Should You Download?
+[(link)](https://medium.com/@anubhavgoyal101/the-17gb-version-scored-the-same-as-the-55gb-original-which-model-file-should-you-download-90ecb42b4bd3?sk=e5eef35f5ee987049fa9cc71753090e6)
+
 - Tom Lane on the Architectural Decisions That Shaped 30 Years of Postgres
 [(link)](https://www.snowflake.com/en/blog/engineering/30-years-of-postgres-architecture-tom-lane/)
 
