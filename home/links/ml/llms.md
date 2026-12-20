@@ -23,6 +23,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- Best Claude Code Skills You Must Use as a Developer
+[(link)](https://medium.com/@saquibdev/6fb8da584ae7?sk=211f34deb16daa3f47f191401bebe5a6)
 - Build a Project Knowledge Base for Claude Code
 [(link)](https://medium.com/@pankaj_pandey/build-a-project-knowledge-base-for-claude-code-8cf48f350bdc)
 - CLAUDE.md vs SKILL.md vs MCP: The Modern Agent Stack Explained

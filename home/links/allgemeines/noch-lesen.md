@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- ChatGPT vs Claude for Coding: My Clear Verdict
+[(link)](https://python.plainenglish.io/chatgpt-vs-claude-for-coding-my-clear-verdict-91527bbf14a3?sk=21a8357a0d64ef5a5f8d2650959eacbe)
+
 - Building Quixote: A C++20 Arrow Query Engine Written with Coding Agents
 [(link)](https://kenn.io/blog/building-quixote/)
 

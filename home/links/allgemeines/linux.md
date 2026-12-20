@@ -49,6 +49,8 @@ is_slide: 0
 
 
 # network
+- 6 Nmap Commands That Reveal Everything a Server Is Trying to Hide
+[(link)](https://meetcyber.net/6-nmap-commands-that-reveal-everything-a-server-is-trying-to-hide-576c726096c7)
 - Networking for DevOps
 [(link)](https://medium.com/write-a-catalyst/networking-for-devops-the-complete-beginner-to-advanced-guide-for-modern-engineers-2cc5be694140)
 - One Command Gave My localhost Real HTTPS
