@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- DuckDB is threatening BigQuery, Snowflake, Databricks, and Redshift
+[(link)](https://vutr.substack.com/p/duckdb-is-threatening-bigquery-snowflake?r=2rj6sg&utm_campaign=post&utm_medium=web)
+
 - ChatGPT vs Claude for Coding: My Clear Verdict
 [(link)](https://python.plainenglish.io/chatgpt-vs-claude-for-coding-my-clear-verdict-91527bbf14a3?sk=21a8357a0d64ef5a5f8d2650959eacbe)
 

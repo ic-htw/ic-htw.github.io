@@ -23,6 +23,8 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- Using Claude? You Need This Folder System
+[(link)](https://blog.stackademic.com/using-claude-you-need-this-folder-system-8100745006fd?sk=806e12edda1ce64c4123ef1ddafce98c)
 - Best Claude Code Skills You Must Use as a Developer
 [(link)](https://medium.com/@saquibdev/6fb8da584ae7?sk=211f34deb16daa3f47f191401bebe5a6)
 - Build a Project Knowledge Base for Claude Code
