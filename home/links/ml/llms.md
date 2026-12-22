@@ -23,6 +23,10 @@ is_slide: 0
 
 # ai provider
 ## anthropic
+- 10 Claude Code Features Every Dev Should Know
+[(link)](https://medium.com/@urvvil08/10-claude-code-features-for-daily-work-4b3316b32dee)
+- Claude Code’s Secret Weapon: A Complete Guide to CLAUDE.md
+[(link)](https://pub.towardsai.net/claude-codes-secret-weapon-a-complete-guide-to-claude-md-cc1132b54774?sk=c344a09af00f7a340bacbff1d45c1621)
 - Using Claude? You Need This Folder System
 [(link)](https://blog.stackademic.com/using-claude-you-need-this-folder-system-8100745006fd?sk=806e12edda1ce64c4123ef1ddafce98c)
 - Best Claude Code Skills You Must Use as a Developer
