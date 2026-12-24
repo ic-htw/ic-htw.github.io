@@ -9,6 +9,12 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Why Senior Data Engineers Write SQL Differently
+[(link)](https://medium.com/towards-data-engineering/why-senior-data-engineers-write-sql-differently-9547a76ac3bf)
+
+- PostgreSQL 19 Has 6 Features That Solve Problems Developers Still Work Around
+[(link)](https://medium.com/@Krishnajlathi/postgresql-19-has-6-features-that-solve-problems-developers-still-work-around-4eb1a4e8184d)
+
 - DuckDB is threatening BigQuery, Snowflake, Databricks, and Redshift
 [(link)](https://vutr.substack.com/p/duckdb-is-threatening-bigquery-snowflake?r=2rj6sg&utm_campaign=post&utm_medium=web)
 
