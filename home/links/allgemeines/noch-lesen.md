@@ -9,6 +9,24 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Did Anthropic Just Kill Rust? Read the Warning Label First
+[(link)](https://ai.plainenglish.io/did-anthropic-just-kill-rust-read-the-warning-label-first-3a144a0f4def)
+
+- PostgreSQL vs DuckDB vs ClickHouse on the Same 100 Million Rows
+[(link)](https://isaactonyloi-it.medium.com/postgresql-vs-duckdb-vs-clickhouse-on-the-same-100-million-rows-da6ddc1be6c8)
+
+- Rust Ownership vs. Go Garbage Collection: What 10 Million Requests Taught Us
+[(link)](https://medium.com/@anshusinghal703/rust-ownership-vs-go-garbage-collection-what-10-million-requests-taught-us-5db0e5a265a3)
+
+- 7 Simple Coding Patterns That Solve Surprisingly Complex Problems
+[(link)](https://medium.com/skillstuff/7-simple-coding-patterns-that-solve-surprisingly-complex-problems-06a444b4d278?sk=8dd9af9f2b8733018bf6375a22ead500)
+
+- Amazon’s Engineers Have a New Word for Docs Nobody Reads: “AI;DR”
+[(link)](https://medium.com/beyond-localhost/amazons-engineers-have-a-new-word-for-docs-nobody-reads-ai-dr-e9d9c43c3d5a)
+
+- Browsers Just Took Five More Jobs From JavaScript
+[(link)](https://medium.com/@TusharKanjariya/browsers-just-took-five-more-jobs-from-javascript-59e2470d0c84?sk=55208b7d3554fc4574b5f859a60a96bb)
+
 - Why Senior Data Engineers Write SQL Differently
 [(link)](https://medium.com/towards-data-engineering/why-senior-data-engineers-write-sql-differently-9547a76ac3bf)
 
