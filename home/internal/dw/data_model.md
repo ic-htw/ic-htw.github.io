@@ -1,3 +1,6 @@
+---
+layout: default1
+---
 # Data model: `dw.duckdb`
 
 Extracted from `dw.md`. Foreign keys are inferred (not declared in the source schema).

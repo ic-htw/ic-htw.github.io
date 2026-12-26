@@ -1,3 +1,6 @@
+---
+layout: default1
+---
 # Data dictionary: `dw.duckdb`
 
 Generated 2026-12-10 from the **MySQL source schema** (`information_schema`: column types, nullability, keys, indexes) combined with the data in its DuckDB copy `dw.duckdb` (created with `mysql_to_duckdb.py`). It contains **97 tables** in schema `main` and **1530 columns**. The data appears to be an anonymized MIT data warehouse sample (academic terms, subjects and catalog, facilities/space, HR and directory data, libraries, IAP, Moira lists, time dimensions). Large tables are capped at 10,000 rows in this extract.

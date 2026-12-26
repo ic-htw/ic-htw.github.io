@@ -748,9 +748,12 @@ home: &r
           - t: Ressourcen
             ts: Ressourcen
             url: /home/sonstiges/p/ressourcen.html         
-          - t: Fahradzählung
-            ts: Fahradzählung
+          - t: Fahrradzählung
+            ts: Fahrradzählung
             url: /home/lv/dmdb/ab/ab-04.html
+          - t: dw
+            ts: dw
+            url: /home/internal/dw/dwpage.html
       - t: Links
         ts: Links
         url: /home/links/links.html

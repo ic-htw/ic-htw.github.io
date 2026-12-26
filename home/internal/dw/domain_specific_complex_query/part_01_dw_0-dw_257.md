@@ -1,3 +1,6 @@
+---
+layout: default1
+---
 # dev.json: domain-specific complex query (part 1/10)
 
 258 entries: dw_0 to dw_257.

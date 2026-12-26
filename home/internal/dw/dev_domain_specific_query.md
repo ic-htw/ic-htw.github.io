@@ -1,3 +1,6 @@
+---
+layout: default1
+---
 # dev.json: domain-specific query
 
 643 entries.
