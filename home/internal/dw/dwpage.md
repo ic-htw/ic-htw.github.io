@@ -36,3 +36,6 @@ is_slide: 0
 - [dw_12_finance.png](/home/internal/dw/png/dw_12_finance.png)
 - [dw_13_other_reference_data.png](/home/internal/dw/png/dw_13_other_reference_data.png)
 - [dw_99_complete.png](/home/internal/dw/png/dw_99_complete.png)
+
+# Tables
+- [ACADEMIC_TERMS.md](/home/internal/dw/tables/ACADEMIC_TERMS.html)
