@@ -9,6 +9,15 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Google’s New FREE AI Agent Is Almost Too Good to Be True
+[(link)](https://medium.com/@lazargrr1/googles-new-free-ai-agent-is-almost-too-good-to-be-true-2b5cdf5990f2)
+
+- Convert a SQL Database into a Knowledge Graph — In Your Browser (Live Demo)
+[(link)](https://medium.com/@visrow/convert-a-sql-database-into-a-knowledge-graph-in-your-browser-live-demo-072b0f9f94ec)
+
+- WebLLM
+[(link)](https://github.com/mlc-ai/web-llm)
+
 - Did Anthropic Just Kill Rust? Read the Warning Label First
 [(link)](https://ai.plainenglish.io/did-anthropic-just-kill-rust-read-the-warning-label-first-3a144a0f4def)
 
