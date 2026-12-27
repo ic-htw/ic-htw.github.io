@@ -13,10 +13,12 @@ is_slide: 0
 - [dev_domain_specific_query.md](/home/internal/dw/dev_domain_specific_query.html)
 
 # complex_query
-- [part_01_dw_2572-dw_282.md](/home/internal/dw/complex_query/part_01_dw_2572-dw_2829.html)
+- [part_01_dw_2572-dw_2829.md](/home/internal/dw/complex_query/part_01_dw_2572-dw_2829.html)
+- [part_02_dw_2830-dw_3087.md](/home/internal/dw/complex_query/part_02_dw_2830-dw_3087.html)
 
 # domain_specific_complex_query
 - [part_01_dw_0-dw_257.md](/home/internal/dw/domain_specific_complex_query/part_01_dw_0-dw_257.html)
+- [part_02_dw_258-dw_515.md](/home/internal/dw/domain_specific_complex_query/part_02_dw_258-dw_515.html)
 
 # Diagrams
 - [dw_00_time_terms.png](/home/internal/dw/png/dw_00_time_terms.png)
