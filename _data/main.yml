@@ -643,89 +643,89 @@ home: &r
                   - t: Classroom Exercises
                     ts: Classroom Exercises
                     url: /home/lv/dsml/bi/cr-ex.html
-              - t: AI Generated Reports
-                ts: AI Reports
-                url: /home/lv/dsml/reports/1-reports.html
-                sub:
-                  - t: Metrics in Machine Learning - Slides
-                    ts: Metrics - Slides
-                    url: /home/lv/dsml/reports/metrics-slides.html
-                  - t: Metrics in Machine Learning
-                    ts: Metrics
-                    url: /home/lv/dsml/reports/metrics.html
-                  - t: Kaggle Competion Metrics
-                    ts: Kaggle Competion Metrics
-                    url: /home/lv/dsml/reports/kaggle-metrics.html
-                  - t: Exploratory Data Analysis - Slides
-                    ts: EDA - Slides
-                    url: /home/lv/dsml/reports/eda-slides.html
-                  - t: Exploratory Data Analysis
-                    ts: EDA
-                    url: /home/lv/dsml/reports/eda.html
-                  - t: Visualization Types and Uses - Slides
-                    ts: Visualization - Slides
-                    url: /home/lv/dsml/reports/viz-slides.html
-                  - t: Visualization Types and Uses
-                    ts: Visualization
-                    url: /home/lv/dsml/reports/viz.html
-                  - t: Visualization Python Libraries - Slides
-                    ts: Visualization Python Libraries - Slides
-                    url: /home/lv/dsml/reports/viz-python-slides.html
-                  - t: Visualization Python Libraries
-                    ts: Visualization Python Libraries
-                    url: /home/lv/dsml/reports/viz-python.html
-                  - t: Correlation in Machine Learning - Slides
-                    ts: Correlation - Slides
-                    url: /home/lv/dsml/reports/correlation-slides.html
-                  - t: Correlation in Machine Learning
-                    ts: Correlation
-                    url: /home/lv/dsml/reports/correlation.html
-                  - t: Cross-Validation in Machine Learning - Slides
-                    ts: Cross-Validation - Slides
-                    url: /home/lv/dsml/reports/cross-validation-slides.html
-                  - t: Cross-Validation in Machine Learning
-                    ts: Cross-Validation 
-                    url: /home/lv/dsml/reports/cross-validation.html
-                  - t: Gradient Boosting vs Random Forest - Slides
-                    ts: GradBoost vs RF - Slides
-                    url: /home/lv/dsml/reports/gradboost_rf-slides.html
-                  - t: Gradient Boosting vs Random Forest
-                    ts: GradBoost vs RF
-                    url: /home/lv/dsml/reports/gradboost_rf.html
-                  - t: Boosting Algorithms - A Comparative Analysis
-                    ts: Boosting Algorithms
-                    url: /home/lv/dsml/reports/boosting-algos.html
-                  - t: Kaggle Grandmaster Advice
-                    ts: Advice
-                    url: /home/lv/dsml/reports/advice.html
-              - t: zzz
-                ts: zzz
-                url: /home/lv/dsml/zzz/1-zzz.html
-                sub:
-                  - t: Material
-                    ts: Material
-                    url: /home/lv/dsml/zzz/material.html
-                  - t: q-clv-combined
-                    ts: q-clv-combined
-                    url: /home/lv/dsml/zzz/q-clv-combined.html
-                  - t: q-clv01
-                    ts: q-clv01
-                    url: /home/lv/dsml/zzz/q-clv01.html
-                  - t: q-clv02
-                    ts: q-clv02
-                    url: /home/lv/dsml/zzz/q-clv02.html
-                  - t: q-clv03
-                    ts: q-clv03
-                    url: /home/lv/dsml/zzz/q-clv03.html
-                  - t: q-clv04
-                    ts: q-clv04
-                    url: /home/lv/dsml/zzz/q-clv04.html
-                  - t: q-clv05
-                    ts: q-clv05
-                    url: /home/lv/dsml/zzz/q-clv05.html
-                  - t: q-clv
-                    ts: q-clv
-                    url: /home/lv/dsml/zzz/q-clv.html
+              # - t: AI Generated Reports
+              #   ts: AI Reports
+              #   url: /home/lv/dsml/reports/1-reports.html
+              #   sub:
+              #     - t: Metrics in Machine Learning - Slides
+              #       ts: Metrics - Slides
+              #       url: /home/lv/dsml/reports/metrics-slides.html
+              #     - t: Metrics in Machine Learning
+              #       ts: Metrics
+              #       url: /home/lv/dsml/reports/metrics.html
+              #     - t: Kaggle Competion Metrics
+              #       ts: Kaggle Competion Metrics
+              #       url: /home/lv/dsml/reports/kaggle-metrics.html
+              #     - t: Exploratory Data Analysis - Slides
+              #       ts: EDA - Slides
+              #       url: /home/lv/dsml/reports/eda-slides.html
+              #     - t: Exploratory Data Analysis
+              #       ts: EDA
+              #       url: /home/lv/dsml/reports/eda.html
+              #     - t: Visualization Types and Uses - Slides
+              #       ts: Visualization - Slides
+              #       url: /home/lv/dsml/reports/viz-slides.html
+              #     - t: Visualization Types and Uses
+              #       ts: Visualization
+              #       url: /home/lv/dsml/reports/viz.html
+              #     - t: Visualization Python Libraries - Slides
+              #       ts: Visualization Python Libraries - Slides
+              #       url: /home/lv/dsml/reports/viz-python-slides.html
+              #     - t: Visualization Python Libraries
+              #       ts: Visualization Python Libraries
+              #       url: /home/lv/dsml/reports/viz-python.html
+              #     - t: Correlation in Machine Learning - Slides
+              #       ts: Correlation - Slides
+              #       url: /home/lv/dsml/reports/correlation-slides.html
+              #     - t: Correlation in Machine Learning
+              #       ts: Correlation
+              #       url: /home/lv/dsml/reports/correlation.html
+              #     - t: Cross-Validation in Machine Learning - Slides
+              #       ts: Cross-Validation - Slides
+              #       url: /home/lv/dsml/reports/cross-validation-slides.html
+              #     - t: Cross-Validation in Machine Learning
+              #       ts: Cross-Validation 
+              #       url: /home/lv/dsml/reports/cross-validation.html
+              #     - t: Gradient Boosting vs Random Forest - Slides
+              #       ts: GradBoost vs RF - Slides
+              #       url: /home/lv/dsml/reports/gradboost_rf-slides.html
+              #     - t: Gradient Boosting vs Random Forest
+              #       ts: GradBoost vs RF
+              #       url: /home/lv/dsml/reports/gradboost_rf.html
+              #     - t: Boosting Algorithms - A Comparative Analysis
+              #       ts: Boosting Algorithms
+              #       url: /home/lv/dsml/reports/boosting-algos.html
+              #     - t: Kaggle Grandmaster Advice
+              #       ts: Advice
+              #       url: /home/lv/dsml/reports/advice.html
+              # - t: zzz
+              #   ts: zzz
+              #   url: /home/lv/dsml/zzz/1-zzz.html
+              #   sub:
+              #     - t: Material
+              #       ts: Material
+              #       url: /home/lv/dsml/zzz/material.html
+              #     - t: q-clv-combined
+              #       ts: q-clv-combined
+              #       url: /home/lv/dsml/zzz/q-clv-combined.html
+              #     - t: q-clv01
+              #       ts: q-clv01
+              #       url: /home/lv/dsml/zzz/q-clv01.html
+              #     - t: q-clv02
+              #       ts: q-clv02
+              #       url: /home/lv/dsml/zzz/q-clv02.html
+              #     - t: q-clv03
+              #       ts: q-clv03
+              #       url: /home/lv/dsml/zzz/q-clv03.html
+              #     - t: q-clv04
+              #       ts: q-clv04
+              #       url: /home/lv/dsml/zzz/q-clv04.html
+              #     - t: q-clv05
+              #       ts: q-clv05
+              #       url: /home/lv/dsml/zzz/q-clv05.html
+              #     - t: q-clv
+              #       ts: q-clv
+              #       url: /home/lv/dsml/zzz/q-clv.html
           - t: Projekt Business Intelligence
             ts: PBI
             url: /home/lv/pbi/pbi.html
