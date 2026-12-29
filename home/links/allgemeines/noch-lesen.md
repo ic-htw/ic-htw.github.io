@@ -9,6 +9,15 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Here is how future OLAP databases will be built in 2027
+[(link)](https://vutr.substack.com/p/here-is-how-future-olap-databases?r=2rj6sg&utm_campaign=post&utm_medium=web)
+
+- The U.S. Can Build Nuclear Weapons, But Not Another TSMC?
+[(link)](https://medium.com/predict/why-america-cant-build-its-own-tsmc-4bc71ff5eac7)
+
+- Google’s OKF -Open Knowledge Format: A Complete Practical Guide
+[(link)](https://medium.com/@mehulpratapsingh/googles-okf-open-knowledge-format-a-complete-practical-guide-3852395b7bb4)
+
 - Google’s New FREE AI Agent Is Almost Too Good to Be True
 [(link)](https://medium.com/@lazargrr1/googles-new-free-ai-agent-is-almost-too-good-to-be-true-2b5cdf5990f2)
 
