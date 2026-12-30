@@ -9,6 +9,15 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Pydantic in Python — All You Need To Know
+[(link)](https://python.plainenglish.io/pydantic-in-python-all-you-need-to-know-c1140522bc2d)
+
+- Pandas vs. Polars vs. DuckDB: Which One Should You Use for Data Analysis?
+[(link)](https://medium.com/data-science-collective/pandas-vs-polars-vs-duckdb-which-one-should-you-use-for-data-analysis-2204b02fcf31)
+
+- Donald Trump Hired Me as His Lawyer. Ten Years Later, Here’s What I Got Right.
+[(link)](https://medium.com/the-political-prism/donald-trump-hired-me-as-his-lawyer-ten-years-later-heres-what-i-got-right-b949628dc206)
+
 - Here is how future OLAP databases will be built in 2027
 [(link)](https://vutr.substack.com/p/here-is-how-future-olap-databases?r=2rj6sg&utm_campaign=post&utm_medium=web)
 
