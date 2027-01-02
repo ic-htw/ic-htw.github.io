@@ -9,6 +9,9 @@ is_slide: 0
 - aaa
 [(link)](bbb)
 -->
+- Your Distributed Database Lost to One Postgres Server. Let That Sink In.
+[(link)](https://medium.com/@maahisoft20/your-distributed-database-lost-to-one-postgres-server-let-that-sink-in-acc24b8d760c)
+
 - Pydantic in Python — All You Need To Know
 [(link)](https://python.plainenglish.io/pydantic-in-python-all-you-need-to-know-c1140522bc2d)
 
